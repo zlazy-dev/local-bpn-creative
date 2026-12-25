@@ -11,17 +11,7 @@
   padding-bottom: env(safe-area-inset-bottom, 0px);
   color-scheme: light;
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #0a1310;
-    --card: #14201c;
-    --ink: #eef3f1;
-    --mute: #9db0a9;
-    --line: #263731;
-    --tint: #7fcab3;
-    color-scheme: dark;
-  }
-}
+
 :root[data-theme="dark"] {
   --bg: #0a1310;
   --card: #14201c;

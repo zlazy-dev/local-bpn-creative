@@ -10,7 +10,7 @@ const P = {
   "045": "img/045.jpg",
   "050": "img/050.jpg",
   "052": "img/052.jpg",
-  "hero": "img/hero.jpg",
+  hero: "img/hero.jpg",
   a042: "img/a042.jpg",
   a05: "img/a05.jpg",
   a09: "img/a09.jpg",

@@ -65,7 +65,7 @@ document.addEventListener("keydown", (e) => {
 });
 function route() {
   let h = location.hash.slice(1);
-  if (!["beranda", "portofolio", "katalog", "pesan"].includes(h)) h = "beranda";
+  if (!["beranda", "profil", "portofolio", "katalog", "pesan"].includes(h)) h = "beranda";
   $$("section").forEach((s2) => {
     const on = h === "beranda" || s2.id === h || (h === "pesan" && s2.id === "kontak");
     s2.hidden = !on;
